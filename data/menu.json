@@ -1,0 +1,30 @@
+{
+  "categories": [
+    {
+      "name": "Espresso & Coffee",
+      "items": [
+        {"name":"Shot","price":1.00},
+        {"name":"Espresso","price":2.00},
+        {"name":"Macchiato","price":2.50},
+        {"name":"Latte","price":3.50,"best":true},
+        {"name":"Cappuccino","price":3.00}
+      ]
+    },
+    {
+      "name": "Iced Drinks",
+      "items": [
+        {"name":"Iced Americano","price":2.50},
+        {"name":"Iced Latte","price":3.75,"best":true},
+        {"name":"Iced Mocha","price":4.50}
+      ]
+    },
+    {
+      "name": "Grab-and-Go Bites",
+      "items": [
+        {"name":"Pastry","price":2.50},
+        {"name":"Bagel","price":3.00},
+        {"name":"Sandwich","price":6.50}
+      ]
+    }
+  ]
+}
